@@ -1,0 +1,7 @@
+VELORA — demo vetrina gratuita
+
+Apri index.html nel browser per vedere l'anteprima.
+I prodotti sono dimostrativi: non sono acquistabili.
+Non ci sono carrello, checkout o pagamenti.
+Per pubblicare gratuitamente questa demo si può usare GitHub Pages; il dominio personalizzato si può collegare in seguito.
+Prima di attivare vendite, verifica gli obblighi legali applicabili.
